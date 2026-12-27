@@ -1,8 +1,32 @@
 # Ajith Aredla
 
-**Senior Product Manager | GTM Engineering and Operations | Strategy**
+**Senior Product Manager, AI and GTM Systems**
 
-I decide what's worth building, build it, and test that it works. 8+ years in enterprise software, from data platforms and integrations to B2B AI products. My focus now is AI systems and GTM engineering.
+*I set the strategy, build the system, and test that it works.*
+
+8+ years in enterprise software, from data platforms and integrations to B2B AI products. My focus now is AI systems and GTM engineering.
+
+## Problems I've solved
+
+### AI quality for a legal platform (2,000+ users)
+
+The AI sometimes made things up. I studied 150 real outputs with experts and fixed the top 5 causes. **The rate of made-up answers fell 30%.**
+
+### ScheduleIQ: AI reports for construction teams
+
+Teams wrote schedule reports by hand. I built an AI tool that drafts them, checks them against the source data and sends doubtful ones to a person. **It saves 20+ hours per reporting cycle.**
+
+### [Carve](https://github.com/ajitaredla/Carve): helps food brands get ready for stores
+
+*Side project, code is public.* One AI writes the documents and a second one checks them. The checker missed a made-up claim, so I fixed it. **It then passed all 40 test runs.**
+
+**More projects:** [CareFlow Analytics](https://github.com/ajitaredla/careflow-analytics) turns public Medicare records into summary tables, then answers plain-English questions about them.
+
+## Impact at scale
+
+- Moved 40+ state agencies onto one data platform. **On-time reporting improved 90%.**
+- Used customer data to set the roadmap. **NPS rose from 52 to 71.**
+- Turned unclear requests into clear product plans. **Unblocked $2M+ in contracts.**
 
 ## What I do
 
@@ -10,20 +34,6 @@ I decide what's worth building, build it, and test that it works. 8+ years in en
 - **Product:** discovery, roadmap, launch and adoption
 - **GTM engineering and operations:** account research, enrichment, scoring and routing
 - **AI quality:** testing, release checks and human review
-
-## Selected work
-
-**[Carve](https://github.com/ajitaredla/Carve):** scores a food brand's readiness for a grocery retailer, flags the biggest blocker, and drafts the documents to fix it. Retailer rules are sample data for now.
-
-*What broke:* in one test case, the AI checker passed a made-up claim in 1 of 5 runs. I moved it to a stronger model and fixed its instructions, data and tests. On the re-run, all 40 checks passed.
-
-**[CareFlow Analytics](https://github.com/ajitaredla/careflow-analytics):** turns public Medicare records into summary tables, then answers plain-English questions about the top states and procedures.
-
-## Results
-
-- One self-service data platform used by 40+ state agencies
-- Customer NPS raised from 52 to 71
-- 20+ hours of manual reporting removed per cycle
 
 ## How I work
 
