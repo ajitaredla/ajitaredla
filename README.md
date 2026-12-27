@@ -45,8 +45,9 @@ Clay · HubSpot · n8n · Claude Code · Langfuse · SQL · Databricks · BigQue
 
 ## Certifications
 
-- Claude Certified Architect – Professional (Anthropic)
-- Outbound Automation Certification (Clay)
+- [Claude Certified Architect – Professional](https://www.credly.com/badges/8885141d-e2c8-4537-a1ca-a34f68d7e292) (Anthropic)
+- [Clay Certified: Outbound Automation](https://www.gtmcerts.com/cert/credentials/d3821c7b-1284-4d72-b760-5cfb78b080cb) (Clay)
+- [AWS Agentic AI Demonstrated](https://www.credly.com/badges/daa38e28-2e91-4eae-a6ee-cea7f13bf08f) (AWS)
 - Google Cloud Certified Architect (Google)
 - AWS AI Business Strategist (AWS)
 - Certified SAFe Agile Product Manager
