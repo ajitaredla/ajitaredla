@@ -8,6 +8,10 @@
 
 ## Problems I've solved
 
+### [Signal QA for Zip](https://github.com/ajitaredla/checked-sales-tips): stops bad AI signals before sales reps see them
+
+*GTM engineering project, designed around Zip's sales team.* AI tools can send reps to the wrong company. I built a checker in Python and Claude, a Clay workflow and Salesforce tasks. Each signal is marked good, bad or not sure, with proof. **In practice, the checker kept all 6 good signals and let 1 bad one through. Simple rules kept 4 and let 6 bad ones through.** The full test is in progress.
+
 ### AI quality for a legal platform (2,000+ users)
 
 The AI sometimes made things up. I studied 150 real outputs with experts and fixed the top 5 causes. **The rate of made-up answers fell 30%.**
@@ -15,10 +19,6 @@ The AI sometimes made things up. I studied 150 real outputs with experts and fix
 ### ScheduleIQ: AI reports for construction teams
 
 Teams wrote schedule reports by hand. I built an AI tool that drafts them, checks them against the source data and sends doubtful ones to a person. **It saves 20+ hours per reporting cycle.**
-
-### [Signal QA for Zip](https://github.com/ajitaredla/checked-sales-tips): stops bad AI signals before sales reps see them
-
-*GTM engineering project, designed around Zip's sales team.* AI tools can send reps to the wrong company. I built a checker in Python and Claude, a Clay workflow and Salesforce tasks. Each signal is marked good, bad or not sure, with proof. **In practice, the checker kept all 6 good signals and let 1 bad one through. Simple rules kept 4 and let 6 bad ones through.** The full test is in progress.
 
 ### [Carve](https://github.com/ajitaredla/Carve): helps food brands get ready for stores
 
