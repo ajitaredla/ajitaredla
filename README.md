@@ -16,6 +16,10 @@ The AI sometimes made things up. I studied 150 real outputs with experts and fix
 
 Teams wrote schedule reports by hand. I built an AI tool that drafts them, checks them against the source data and sends doubtful ones to a person. **It saves 20+ hours per reporting cycle.**
 
+### [Signal QA for Zip](https://github.com/ajitaredla/checked-sales-tips): stops bad AI signals before sales reps see them
+
+*GTM engineering project, designed around Zip's sales team.* AI tools can send reps to the wrong company. I built a checker in Python and Claude, a Clay workflow and Salesforce tasks. Each signal is marked good, bad or not sure, with proof. **In practice, the checker kept all 6 good signals and let 1 bad one through. Simple rules kept 4 and let 6 bad ones through.** The full test is in progress.
+
 ### [Carve](https://github.com/ajitaredla/Carve): helps food brands get ready for stores
 
 *Side project, code is public.* One AI writes the documents and a second one checks them. The checker missed a made-up claim, so I fixed it. **It then passed all 40 test runs.**
@@ -41,7 +45,7 @@ Sit with the team → Define "correct" → Build small → Test → Ship and mea
 
 ## Tools
 
-Clay · HubSpot · n8n · Claude Code · Langfuse · SQL · Databricks · BigQuery · Snowflake
+Clay · Salesforce · HubSpot · n8n · Claude Code · Langfuse · SQL · Databricks · BigQuery · Snowflake
 
 ## Certifications
 
